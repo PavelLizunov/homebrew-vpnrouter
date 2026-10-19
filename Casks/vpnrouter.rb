@@ -1,6 +1,6 @@
 cask "vpnrouter" do
-  version "2.50.3"
-  sha256 "201d30bfa42c94469644715de13d10a203d2c143c6963e268356d33ae65c096f"
+  version "2.50.4"
+  sha256 "b524356f332c30b39a6209f34dc50b3d8fece1c5822f7a825814897a42600210"
 
   url "https://github.com/PavelLizunov/VPNRouter/releases/download/v#{version}/VPNRouter-v#{version}-mac.dmg",
       verified: "github.com/PavelLizunov/VPNRouter/"
